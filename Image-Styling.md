@@ -26,7 +26,7 @@
 
 ### Image Grids Explained
 * To put images side by side grid-style, simply put the image embed syntaxes in the same line
-* e.g. `![[image.png|grid]] ![[image.png|grid]] ![[image.png|grid]] ![[image.png|grid]]` will put three images in the same row
+* e.g. `![[image.png|grid]] ![[image.png|grid]] ![[image.png|grid]] ![[image.png|grid]]` will put four images in the same row
 
 **DEMO:**
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20Grid%20Demo.gif)
