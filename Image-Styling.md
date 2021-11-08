@@ -2,6 +2,8 @@
 * [Image Sizes](https://github.com/Emrie-Candera/Bubble-Space-Theme/wiki/_new#image-sizes)
 * [Image Positions](https://github.com/Emrie-Candera/Bubble-Space-Theme/wiki/_new#image-positions)
 	* [Image Grids Explained (with demo)](https://github.com/Emrie-Candera/Bubble-Space-Theme/wiki/_new#image-grids-explained)
+* [Image Shapes and Orientation](https://github.com/Emrie-Candera/Bubble-Space-Theme/wiki/Image-Styling/_edit#image-shapes-and-orientation)
+* [Image Design](https://github.com/Emrie-Candera/Bubble-Space-Theme/wiki/Image-Styling/_edit#image-designs)
 
 **Credits:**
 * The image used in the demo is a [fanart](https://www.newgrounds.com/art/view/mexican64/charlie-hazbin-hotel) of Charlie from the show [Hazbin Hotel](https://www.hazbinhotel.com/) and is drawn by [Mexican64](https://mexican64.newgrounds.com/)
@@ -37,3 +39,9 @@
 | **Landscape** <br> `![[image name.png\|landscape]]` |<img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/image%20landscape.png" width="450">      |
 | **Banner**  <br> `![[image name.png\|banner]]`      |<img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/image%20banner.png" width="450">     |
 | **HR**   <br>  `![[image name.png\|hr]]`            |<img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20hr.png" width="450">      |
+
+## Image Designs
+| Syntax | Demo |
+|---|---|
+|**Tape** (+ image right) <br> `![[image name.png\|+tape]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20tape.png" width="450"> |
+|**Push Pin** (+image right) <br> `![[image name.png\|+pin]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20Pin.png" width="450">|
