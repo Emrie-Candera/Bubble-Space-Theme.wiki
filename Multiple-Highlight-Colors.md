@@ -7,7 +7,7 @@
 ### Demo
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Highlight%20Demo%201.gif)
 
-## Quicker Highlight Using Templater
+## Quicker Highlight Using Templater Plugin
 * Requires using a plugin called [Templater](https://github.com/SilentVoid13/Templater)
 * This is based on @Chetachi's [Highlitr Templater snippet](https://discord.com/channels/686053708261228577/702656734631821413/849091075771859015)
 
