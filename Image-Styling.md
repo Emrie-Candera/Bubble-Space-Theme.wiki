@@ -45,3 +45,5 @@
 |---|---|
 |**Tape** (+ image right) <br> `![[image name.png\|+tape]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20tape.png" width="450"> |
 |**Push Pin** (+image right) <br> `![[image name.png\|+pin]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20Pin.png" width="450">|
+|**Shadow** <br> `![[image name.png\|-shadow]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20Shadow.png">|
+|**Glow** <br> `![[image name.png\|-glow]]`| <img src="https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Image%20Glow.png">|
