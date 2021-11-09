@@ -1,4 +1,3 @@
-# Multiple Highlight Colors
 * This snippet is based on a combination of @steveyang's [8+8 highlight colors snippet](https://forum.obsidian.md/t/use-nested-tag-to-manage-16-highlight-colors-blod-italic/11050) and @jdanielmourao's Active Line Highlight from [Sanctum Theme](https://github.com/jdanielmourao/obsidian-sanctum)
 
 ## Syntax
