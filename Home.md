@@ -1,1 +1,1 @@
-Welcome to the Bubble-Space-Theme wiki!
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Bubble%20Space%20Wiki.png)
