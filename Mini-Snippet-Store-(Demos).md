@@ -30,6 +30,7 @@ gif by [PLR_Daily](https://tenor.com/view/funniest-animated-gi-fs-of-the-week-fu
 ***
 ## Space Animations
 ⭐ [Download Now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Space%20Animations)
+
 This will enable a motion background of stars. This actually comes from the [Christmas Theme](https://github.com/deathau/obsidian-christmas-theme)'s "snow" feature. When I tried it with my theme it looked like I was moving in space. 
 
 I added an astronaut in the demo because why not? 😅
@@ -39,4 +40,31 @@ Gif from [tk470](https://tenor.com/view/astronaut-float-space-gif-11528699)
 
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/2b98fd9c23bf9462a469df156c4f8b6af2252718/images/Astronaut%20Float.gif)
 
+***
+## 🎨 Theme Presets
+These are color options for the theme with choices available for both Bubble and Space Theme. These are just quick whip-ups so feel free to point out mistakes or even raise ideas/requests ❤️ 
+Available in:
+- Bubble (Light Mode)
+   - Cotton Candy Pink
+   - Mint Green
+   - Boba Milk Tea
+- Space (Dark Mode)
+   - Blue Christmas
+   - Blood Moon
 
+### 🔵 Bubble
+#### Cotton Candy (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Blood%20Moon%20Version.css))
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/CC%20Pink%20v1.3.png)
+
+#### Mint Green (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Mint%20Green%20Version.css))
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Mint%20Green%20v1.3.png)
+
+#### Boba Milk Tea (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Boba%20Milk%20Tea%20Version.css))
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Boba%20Milk%20Tea%20v1.3.png)
+
+### 🌌 Space
+#### Blue Christmas (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Blue%20Christmas%20Version.css))
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Blue%20Xmas%20v1.3.png)
+
+#### Blood Moon (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Blood%20Moon%20Version.css))
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Blood%20Moon%20v1.3.png)
