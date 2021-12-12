@@ -6,10 +6,10 @@ This contains the demos of snippets available in the [Mini Snippet Store](https:
 
 This is the middle ground I found between not wanting to see the frontmatter all the time, and still want to check it easily on occasion. Inspired by `@SLRVb`'s aside hover css
 
-### 🔵 Light Mode (Bubble)
+### Light Mode (Bubble)
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Hover%20Frontmatter-%20Bubble.gif?raw=true)
 
-### 🌌 Dark Mode (Space)
+### Dark Mode (Space)
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Hover%20Frontmatter-%20Space.gif?raw=true)
 
 ***
@@ -19,11 +19,11 @@ This is the middle ground I found between not wanting to see the frontmatter all
 Just added some cute characters to look at while waiting stuff to load.
 ⚠️ This might affect loading time a bit
 
-### 🔵 Light Mode (Bubble)
+### Light Mode (Bubble)
 gif by [Andrew Aquino](https://dribbble.com/shots/2224869-Animated-Puppy?utm_source=Pinterest_Shot&utm_campaign=andjosaquino&utm_content=Animated+Puppy&utm_medium=Social_Share)
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Loading%20Page-%20Bubble.gif?raw=true)
 
-### 🌌 Dark Mode (Space)
+### Dark Mode (Space)
 gif by [PLR_Daily](https://tenor.com/view/funniest-animated-gi-fs-of-the-week-funniest-animated-gi-fs-of-the-week-animated-gi-fs-funniest-gif-14229112)
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Loading%20Page-%20Space.gif?raw=true)
 
@@ -52,7 +52,7 @@ Available in:
    - Blue Christmas
    - Blood Moon
 
-### 🔵 Bubble
+### Bubble
 #### Cotton Candy (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Blood%20Moon%20Version.css))
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/CC%20Pink%20v1.3.png)
 
@@ -62,7 +62,7 @@ Available in:
 #### Boba Milk Tea (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Boba%20Milk%20Tea%20Version.css))
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Boba%20Milk%20Tea%20v1.3.png)
 
-### 🌌 Space
+### Space
 #### Blue Christmas (⭐ [Download now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Blue%20Christmas%20Version.css))
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Blue%20Xmas%20v1.3.png)
 
