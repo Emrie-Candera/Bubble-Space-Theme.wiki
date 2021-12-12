@@ -13,7 +13,7 @@ This is the middle ground I found between not wanting to see the frontmatter all
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Hover%20Frontmatter-%20Space.gif?raw=true)
 
 ***
-## Themed Loading Page
+## 🚀 Themed Loading Page
 ⭐ [Download Now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Themed%20Loading%20Page.css)
 
 Just added some cute characters to look at while waiting stuff to load.
@@ -28,7 +28,7 @@ gif by [PLR_Daily](https://tenor.com/view/funniest-animated-gi-fs-of-the-week-fu
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Loading%20Page-%20Space.gif?raw=true)
 
 ***
-## Space Animations
+## 🚀 Space Animations
 ⭐ [Download Now](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/Mini%20Snippet%20Store/Space%20Animations)
 
 This will enable a motion background of stars. This actually comes from the [Christmas Theme](https://github.com/deathau/obsidian-christmas-theme)'s "snow" feature. When I tried it with my theme it looked like I was moving in space. 
@@ -41,7 +41,7 @@ Gif from [tk470](https://tenor.com/view/astronaut-float-space-gif-11528699)
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/2b98fd9c23bf9462a469df156c4f8b6af2252718/images/Astronaut%20Float.gif)
 
 ***
-## 🎨 Theme Presets
+## 🚀 Theme Presets
 These are color options for the theme with choices available for both Bubble and Space Theme. These are just quick whip-ups so feel free to point out mistakes or even raise ideas/requests ❤️ 
 Available in:
 - Bubble (Light Mode)
