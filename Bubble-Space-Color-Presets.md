@@ -10,6 +10,19 @@ Available in:
    - Blue Christmas
    - Blood Moon
 
+# 📖How to use Color Presets
+### Option 1: Style Settings Plugin
+- For this, you'll need the Style Settings Plugin available in the community plugin store
+- From there you can select the color presets in Bubble Space Settings > Workspace > Theme Presets
+
+### Option 2: Snippet Store
+- This is an option for those who don't want to install a plugin
+- Simply [go to the store](https://github.com/Emrie-Candera/Bubble-Space-Theme/tree/main/Mini%20Snippet%20Store) and download the color preset you want to use
+- Add them to your snippets folder (Your Vault > .obsidian > snippets). 
+   - To find your folder you can go to your system explorer or to Settings > Appearance and click the folder icon inline with the "css snippets" label
+- Toggle the snippet on
+
+# Demo
 ## Bubble
 ### Cotton Candy Pink
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/CC%20Pink%20v1.4.png)
