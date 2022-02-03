@@ -9,8 +9,10 @@ Available in:
 - Space (Dark Mode)
    - Blue Christmas
    - Blood Moon
+   - Eclipse
 
-# 📖How to use Color Presets
+
+# 📖 How to use Color Presets
 ### Option 1: Style Settings Plugin
 - For this, you'll need the Style Settings Plugin available in the community plugin store
 - From there you can select the color presets in Bubble Space Settings > Workspace > Theme Presets
@@ -22,7 +24,7 @@ Available in:
    - To find your folder you can go to your system explorer or to Settings > Appearance and click the folder icon inline with the "css snippets" label
 - Toggle the snippet on
 
-# Demo
+# 🖼️  Demo
 ## Bubble
 ### Cotton Candy Pink
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/CC%20Pink%20v1.4.png)
