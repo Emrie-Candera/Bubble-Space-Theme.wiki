@@ -34,7 +34,7 @@ Available in:
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Mint%20Green%20v1.5.png)
 
 ### Boba Milk Tea 
-![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Boba%20v1.5.png)
+![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Boba%20Milk%20Tea%20v1.5.png)
 
 ### Red Velvet
 ![](https://github.com/Emrie-Candera/Bubble-Space-Theme/blob/main/images/Red%20Velvet%20v1.5.png)
